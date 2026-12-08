@@ -1,0 +1,11 @@
+# FastAPI backend framework
+fastapi
+
+# ASGI server for running FastAPI
+uvicorn[standard]
+
+# MongoDB database driver
+pymongo
+
+# Read environment variables from .env
+python-dotenv
